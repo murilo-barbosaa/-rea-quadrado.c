@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(){
+int lado;
+int area;
+int perimetro;
+
+printf("Digite o tamanho do lado\n");
+scanf("%d",&lado);
+
+if(lado>0){
+perimetro=4*lado;
+area=lado*lado;
+printf("o perimetro e: %d\n",perimetro);
+printf("a area: %d\n",area);
+}
+else{
+printf("Invalido valor menor que 0");
+}
+
+}
