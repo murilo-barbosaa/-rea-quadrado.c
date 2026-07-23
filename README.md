@@ -1,1 +1,1 @@
-# -rea-quadrado.c
+calculo área e perimetro quadrado
